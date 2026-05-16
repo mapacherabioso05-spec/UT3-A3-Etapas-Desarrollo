@@ -14,7 +14,7 @@ El análisis de requisitos es la fase en la que se estudia qué necesita el clie
 
 Un buen análisis de requisitos es muy importante, porque si esta parte se hace mal, el software puede terminar resolviendo un problema distinto al que realmente tenía el usuario.
 
-![Análisis de requisitos](https://source.unsplash.com/900x400/?requirements,planning,software)
+![Análisis de requisitos](img/analisis.png)
 
 ### 1.1 Requisitos funcionales
 
@@ -22,7 +22,7 @@ Los requisitos funcionales describen las acciones o funciones concretas que debe
 
 Por ejemplo, en una aplicación de tienda online, algunos requisitos funcionales podrían ser registrar usuarios, iniciar sesión, añadir productos al carrito, realizar pagos o consultar pedidos.
 
-![Requisitos funcionales](https://source.unsplash.com/900x400/?software,functionality,application)
+![Requisitos funcionales](image/funcionales.jpg)
 
 ### 1.2 Requisitos no funcionales
 
@@ -30,7 +30,7 @@ Los requisitos no funcionales describen cómo debe comportarse el sistema. No se
 
 Por ejemplo, un requisito no funcional podría ser que la página cargue en menos de tres segundos o que las contraseñas de los usuarios se almacenen de forma segura.
 
-![Requisitos no funcionales](https://source.unsplash.com/900x400/?cybersecurity,performance,technology)
+![Requisitos no funcionales](img/nofuncional.jpeg)
 
 ---
 
@@ -40,7 +40,7 @@ La fase de diseño consiste en planificar cómo se va a construir el software. A
 
 Esta etapa sirve como una especie de plano antes de empezar a programar. Si el diseño está bien hecho, la codificación será más ordenada y será más fácil mantener el programa en el futuro.
 
-![Diseño de software](https://source.unsplash.com/900x400/?software,design,architecture)
+![Diseño de software](img/diseño.jpg)
 
 ---
 
@@ -50,7 +50,7 @@ La codificación es la fase en la que los programadores escriben el código fuen
 
 La compilación, en los lenguajes que la necesitan, consiste en traducir el código fuente a un formato que pueda entender la máquina. Durante este proceso pueden detectarse errores de sintaxis que deben corregirse antes de continuar.
 
-![Codificación](https://source.unsplash.com/900x400/?programming,code,developer)
+![Codificación](img/codificacion.jpg)
 
 ---
 
@@ -60,7 +60,7 @@ La fase de pruebas tiene como objetivo comprobar que el software funciona correc
 
 Las pruebas son fundamentales porque permiten detectar problemas antes de que el programa llegue al usuario final. Cuanto antes se detecta un error, más fácil y menos costoso suele ser corregirlo.
 
-![Pruebas de software](https://source.unsplash.com/900x400/?software,testing,quality)
+![Pruebas de software](img/pruebas.webp)
 
 ### 4.1 Pruebas unitarias
 
@@ -68,7 +68,7 @@ Las pruebas unitarias se centran en comprobar partes pequeñas del programa, com
 
 Por ejemplo, si existe una función que calcula el área de un rectángulo, una prueba unitaria comprobaría que devuelve el resultado correcto al introducir diferentes valores.
 
-![Pruebas unitarias](https://source.unsplash.com/900x400/?unit,test,code)
+![Pruebas unitarias](img/pruebasunitarias.jpeg)
 
 ### 4.2 Pruebas de integración
 
@@ -76,7 +76,7 @@ Las pruebas de integración comprueban que varios módulos o partes del sistema 
 
 Por ejemplo, una prueba de integración podría verificar que el formulario de registro guarda correctamente los datos del usuario en la base de datos.
 
-![Pruebas de integración](https://source.unsplash.com/900x400/?integration,software,systems)
+![Pruebas de integración](img/inegracion.jpg)
 
 ---
 
@@ -86,7 +86,7 @@ La explotación es la fase en la que el software se pone en funcionamiento en el
 
 En esta etapa se instala la aplicación, se configura el sistema, se preparan los servidores y se permite que los usuarios empiecen a utilizar el software.
 
-![Explotación](https://source.unsplash.com/900x400/?server,deployment,technology)
+![Explotación](img/explotación.jpg)
 
 ---
 
@@ -96,7 +96,7 @@ El mantenimiento es la fase posterior a la puesta en funcionamiento del software
 
 Esta fase puede durar mucho tiempo, ya que un programa suele necesitar cambios a medida que cambian las necesidades de los usuarios o la tecnología utilizada.
 
-![Mantenimiento](https://source.unsplash.com/900x400/?maintenance,software,computer)
+![Mantenimiento](img/mantenimiento.jpeg)
 
 ---
 
@@ -115,7 +115,7 @@ Algunos tipos de documentos habituales son:
 
 La documentación es importante porque facilita el uso, la mejora y el mantenimiento del software a lo largo del tiempo.
 
-![Documentación](https://source.unsplash.com/900x400/?documentation,documents,software)
+![Documentación](img/documentacion.jpg)
 
 ---
 
