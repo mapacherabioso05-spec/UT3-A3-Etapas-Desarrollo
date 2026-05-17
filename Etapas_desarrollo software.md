@@ -123,11 +123,11 @@ La documentación es importante porque facilita el uso, la mejora y el mantenimi
 
 A continuación se inserta un vídeo relacionado con las fases del desarrollo software:
 
-[Ver vídeo sobre las fases del desarrollo software](https://www.youtube.com/results?search_query=fases+del+desarrollo+de+software)
+[Ver vídeo sobre las fases del desarrollo software](https://www.youtube.com/watch?v=TLVDBAo1aEY)
 
 También se puede insertar como imagen enlazada:
 
-[![Vídeo sobre fases del desarrollo software](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/results?search_query=fases+del+desarrollo+de+software)
+[![Vídeo sobre fases del desarrollo software](https://www.youtube.com/watch?v=TLVDBAo1aEY)](https://www.youtube.com/results?search_query=fases+del+desarrollo+de+software)
 
 ---
 
